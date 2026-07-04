@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "uk-rss-feed-reader",
+  "title": "RSS Feed to JSON Converter",
+  "description": "Convert RSS and Atom feeds into structured JSON data. Returns article titles, links, publish dates, authors, summaries, and tags. Handy for monitoring competitor content, tracking industry news, or building content pipelines from any RSS source.",
+  "version": "0.1",
+  "dockerfile": "../Dockerfile",
+  "input": "../input_schema.json",
+  "output": {
+    "actorOutputSchemaVersion": 1,
+    "title": "Feed Data",
+    "description": "Structured article data from RSS/Atom feeds",
+    "properties": {
+      "results": {
+        "title": "Feed Results",
+        "type": "string",
+        "description": "Parsed feed metadata and article entries",
+        "template": "{{dataset}}"
+      }
+    }
+  }
+}

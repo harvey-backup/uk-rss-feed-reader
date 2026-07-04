@@ -1,0 +1,24 @@
+{
+  "title": "RSS Feed to JSON Converter",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "feeds": {
+      "title": "Feed URLs",
+      "type": "array",
+      "description": "List of RSS or Atom feed URLs to fetch",
+      "editor": "stringList",
+      "items": {"type": "string"},
+      "prefill": ["https://feeds.bbci.co.uk/news/rss.xml"]
+    },
+    "max_items": {
+      "title": "Max Items Per Feed",
+      "type": "integer",
+      "description": "Maximum number of articles to return per feed",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100
+    }
+  },
+  "required": ["feeds"]
+}
